@@ -1,0 +1,27 @@
+<resources>
+    <color name="backgroundColor">#FFFFFF</color>
+    <color name="primaryTextColor">#000000</color>
+    <color name="secondaryTextColor">#666666</color>
+    <color name="buttonTintColor">#3F51B5</color>
+    <color name="accentColor">#1E88E5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="teal_200">#FFFFFF</color>
+    <color name="editTextTextColor">#000000</color>
+    <color name="editTextHintColor">#666666</color>
+    <color name="editTextBackgroundColor">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#5D5555</color>
+    
+    <color name="darkBackgroundColor">#121212</color>
+    <color name="darkPrimaryTextColor">#FFFFFF</color>
+    <color name="darkSecondaryTextColor">#B3B3B3</color>
+    <color name="darkButtonTintColor">#4A90E2</color>
+    <color name="darkAccentColor">#64B5F6</color>
+    <color name="darkEditTextBackgroundColor">#1E1E1E</color>
+    <color name="darkEditTextTextColor">#FFFFFF</color>
+    <color name="darkEditTextHintColor">#999999</color>
+    <color name="darkCardBackground">#1E1E1E</color>
+    <color name="darkBorderColor">#333333</color>
+
+</resources>
